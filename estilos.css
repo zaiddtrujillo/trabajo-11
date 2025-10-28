@@ -1,0 +1,106 @@
+/* Reset general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fondo y fuente */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #121212;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Contenedor */
+.botones {
+    display: flex;
+    gap: 25px;
+}
+
+/* Botones generales */
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 30px;
+    font-size: 20px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+}
+
+/* Efecto hover */
+.btn:hover {
+    transform: scale(1.1) rotate(15deg);
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.6);
+    filter: brightness(1.2);
+}
+
+/* Pulso "macabro" */
+.btn:before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 300%;
+    height: 300%;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    animation: pulse 1.5s infinite;
+    opacity: 0;
+}
+
+@keyframes pulse {
+    0% { opacity: 0.5; transform: scale(1); }
+    50% { opacity: 0; transform: scale(1.5); }
+    100% { opacity: 0.5; transform: scale(1); }
+}
+
+
+
+/* X (Twitter) */
+.twitter {
+    background-color: #000000;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+.twitter:hover {
+    background-color: #1a1a1a;
+}
+
+/* Clash Royale */
+.clash {
+    background-color: #1E90FF;
+    box-shadow: 0 0 10px rgba(30, 144, 255, 0.7);
+}
+.clash:hover {
+    background-color: #0f6cd6;
+}
+
+/* Spotify */
+.spotify {
+    background-color: #1DB954;
+    box-shadow: 0 0 10px rgba(29, 185, 84, 0.7);
+}
+.spotify:hover {
+    background-color: #169e45;
+}
+
+/* Íconos */
+.btn i {
+    margin-right: 15px;
+    font-size: 24px;
+    transition: color 0.3s ease;
+}
+
+.btn:hover i {
+    color: rgba(255, 255, 255, 0.8);
+}
